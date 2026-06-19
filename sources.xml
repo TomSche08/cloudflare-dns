@@ -1,0 +1,402 @@
+<sources>
+    <programs>
+        <default pathversion="1"></default>
+    </programs>
+    <video>
+        <default pathversion="1"></default>
+        <source>
+            <name>PlexKodiConnect Masterlock Hack</name>
+            <path pathversion="1">plugin://plexkodiconnect/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>PlexKodiConnect Masterlock Hack</name>
+            <path pathversion="1">smb://</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>PlexKodiConnect Masterlock Hack</name>
+            <path pathversion="1">nfs://</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>PlexKodiConnect Masterlock Hack</name>
+            <path pathversion="1">nfs://</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>PlexKodiConnect Masterlock Hack</name>
+            <path pathversion="1">plugin://</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>PlexKodiConnect Masterlock Hack</name>
+            <path pathversion="1">plugin://</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Plex Media Server: uBuRoot</name>
+            <path pathversion="1">upnp://a0d562a7-b8b1-05ca-a29f-a908010bf893/94467912-bd40-4d2f-ad25-7b8423f7b05a/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>PlexKodiConnect Masterlock Hack</name>
+            <path pathversion="1">smb://</path>
+            <allowsharing>true</allowsharing>
+        </source>
+    </video>
+    <music>
+        <default pathversion="1"></default>
+        <source>
+            <name>HardStyle</name>
+            <path pathversion="1">smb://TomTOP-TUF/Users/Public/Music/YTList/</path>
+            <path pathversion="1">smb://TomTOP-TUF/OnionMediaLoader/</path>
+            <thumbnail pathversion="1">special://home/addons/skin.aeon.terror.k21/ownART/TomSche.gif</thumbnail>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Wiedergabelisten</name>
+            <path pathversion="1">special://musicplaylists/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>TomTOP-TUF</name>
+            <path pathversion="1">smb://TomTOP-TUF/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+    </music>
+    <pictures>
+        <default pathversion="1"></default>
+        <source>
+            <name>Ts Comic Pix</name>
+            <path pathversion="1">upnp://fa095ecc-e13e-40e7-8e6c-1ced6f424ca9/4%3acont2%3a585%3apart12%3a19/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+    </pictures>
+    <files>
+        <default pathversion="1"></default>
+        <source>
+            <name>AddOnZIPs</name>
+            <path pathversion="1">smb://Tommek:629078435@TomTOP-TUF/VideosDL/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>KodiWizard</name>
+            <path pathversion="1">smb://Tommek:629078435@TomTOP-TUF/DevelopmentFiles/KodiWizard/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Funsterplace</name>
+            <path pathversion="1">http://funstersplace.net/funs/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>cManRepository</name>
+            <path pathversion="1">http://cmanbuilds.com/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>KodiNerds</name>
+            <path pathversion="1">davs://repo.kodinerds.net:443/webdav/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Monsters</name>
+            <path pathversion="1">https://www.midian.appboxes.co/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>DaButcher</name>
+            <path pathversion="1">http://dabutcher.org/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>DoomzDay</name>
+            <path pathversion="1">https://doomzdayteam.github.io/doomzday/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>EzzerMansWZD</name>
+            <path pathversion="1">http://ezzer-mac.com/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>FrenchDJ</name>
+            <path pathversion="1">https://alivegr.net/master/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>DiggZ</name>
+            <path pathversion="1">http://diggz1.me/diggzrepo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>GrindHouse</name>
+            <path pathversion="1">http://grindhousekodi.us/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>709Repository</name>
+            <path pathversion="1">https://zaxxon709.github.io/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>TheCrew</name>
+            <path pathversion="1">https://team-crew.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>RedWZD</name>
+            <path pathversion="1">https://repo.redwizard.xyz/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>MisFitMods</name>
+            <path pathversion="1">http://misfitmods.com/misfits/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Fitz</name>
+            <path pathversion="1">https://kodifitzwell.github.io/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>NXTFlix</name>
+            <path pathversion="1">https://blry12.github.io/nxtflix/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>CocoJoe</name>
+            <path pathversion="1">https://cocojoe2411.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>NoLimit</name>
+            <path pathversion="1">https://www.nolimitswiz.appboxes.co/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>WilsonFisk</name>
+            <path pathversion="1">https://wilson-fisk.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>FuseAliUnse</name>
+            <path pathversion="1">https://fuse99.com/aliunde/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>NixGates</name>
+            <path pathversion="1">https://nixgates.github.io/packages/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Magnetic</name>
+            <path pathversion="1">http://magnetic.website/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>GUnit</name>
+            <path pathversion="1">https://mrgsi.github.io/glive/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>MrGSI</name>
+            <path pathversion="1">https://github.com/byurske/mrgsi.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Sly</name>
+            <path pathversion="1">http://k.slyguy.xyz/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Umbrella</name>
+            <path pathversion="1">https://umbrellaplug.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>StreamArmy</name>
+            <path pathversion="1">http://streamarmy.co.uk/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Kodi7RD</name>
+            <path pathversion="1">https://kodi7rd.github.io/repository/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>unHingedThemes</name>
+            <path pathversion="1">https://unhingedthemes.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>jewBMX</name>
+            <path pathversion="1">http://jewbmx.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Ezra</name>
+            <path pathversion="1">https://ezra-hubbard.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>TikiPeter</name>
+            <path pathversion="1">https://tikipeter.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>SouthPawLefty</name>
+            <path pathversion="1">https://southpawlefty2468rocky.com/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Loop</name>
+            <path pathversion="1">https://loopaddon.uk/loop19/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Butter</name>
+            <path pathversion="1">https://j1wizard.net/butter/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>a4k-openProject</name>
+            <path pathversion="1">https://a4k-openproject.github.io/a4kSubtitles/packages/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Aenemapy</name>
+            <path pathversion="1">https://aenemapy.github.io/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Drinfernoo</name>
+            <path pathversion="1">https://drinfernoo.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>EinThusan</name>
+            <path pathversion="1">https://eintamil.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>FantazyRepo</name>
+            <path pathversion="1">https://fantazyrepo.uk/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>GoldenFreddy</name>
+            <path pathversion="1">https://goldenfreddy0703.github.io/repository.hooty/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>OctopusRepo</name>
+            <path pathversion="1">https://fuse99.com/octopus/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>TheWareHouse</name>
+            <path pathversion="1">https://github.com/warehousecrates/TheWareHouse/tree/main/matrix/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>PlexConnect</name>
+            <path pathversion="1">https://croneter.github.io/pkc-source/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>MyLostSouls</name>
+            <path pathversion="1">https://mylostsoulspace.co.uk/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Michaz1988</name>
+            <path pathversion="1">https://michaz1988.github.io/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Michaz1988</name>
+            <path pathversion="1">https://github.com/michaz1988/michaz1988.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>KodiOnDemand</name>
+            <path pathversion="1">https://kodiondemand.github.io/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Bugatsinho</name>
+            <path pathversion="1">https://bugatsinho.github.io/repo/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Dregs</name>
+            <path pathversion="1">https://dregs1.github.io/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Dexe</name>
+            <path pathversion="1">https://dexe.win/kodi/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>NewDiggZ</name>
+            <path pathversion="1">https://tinyurl.com/diggz123/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>TomTOP-TUF/open</name>
+            <path pathversion="1">smb://TomTOP-TUF/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>PKC 192.168.178.39</name>
+            <path pathversion="1">smb://192.168.178.39/</path>
+            <allowsharing>false</allowsharing>
+        </source>
+        <source>
+            <name>TVPVR</name>
+            <path pathversion="1">https://github.com/kodi-pvr/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Profil</name>
+            <path pathversion="1">special://profile/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Home</name>
+            <path pathversion="1">special://home/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Skin</name>
+            <path pathversion="1">special://skin/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>XBMC</name>
+            <path pathversion="1">special://xbmc/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Logs</name>
+            <path pathversion="1">special://logpath/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>Temp</name>
+            <path pathversion="1">special://temp/</path>
+            <allowsharing>true</allowsharing>
+        </source>
+        <source>
+            <name>PKC 192.168.l78.39</name>
+            <path pathversion="1">smb://192.168.l78.39/</path>
+            <allowsharing>false</allowsharing>
+        </source>
+    </files>
+    <games>
+        <default pathversion="1"></default>
+    </games>
+</sources>
